@@ -1,0 +1,3 @@
+{"schemaVersion":1,"id":"rogi","version":"1.0","name":"Rogi",
+"entrypoints":{"main":["rogi.Rogi"],"client":["rogi.RogiClient"]},
+"depends":{"fabricloader":">=0.16.0","minecraft":"1.21.1","fabric-api":"*"}}
